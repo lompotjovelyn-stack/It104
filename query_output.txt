@@ -1,0 +1,13 @@
+STEP 3 - matches(('parent', 'X', 'ben'), facts):
+[{'X': 'ana'}]
+
+STEP 6 - grandparents:
+[('ana', 'carl'), ('ana', 'jom'), ('ana', 'nico'), ('ana', 'pia'), ('ben', 'dina'), ('ben', 'hugo')]
+
+STEP 7 - ancestors:
+[('ana', 'ben'), ('ana', 'kira'), ('ben', 'carl'), ('ben', 'nico'), ('ben', 'pia'), ('carl', 'dina'), ('kira', 'jom'), ('pia', 'hugo')]
+
+STEP 8 - STEP8 cyclic fact:
+Added: ('nico', 'nico')
+Ancestor query completed safely:
+[('ana', 'ben'), ('ana', 'kira'), ('ben', 'carl'), ('ben', 'nico'), ('ben', 'pia'), ('carl', 'dina'), ('kira', 'jom'), ('nico', 'nico'), ('pia', 'hugo')]

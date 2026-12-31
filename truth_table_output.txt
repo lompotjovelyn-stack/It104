@@ -1,0 +1,39 @@
+﻿STEP 4 - p or not p
+p	Expr
+True	True
+False	True
+STEP 4 - p and not p
+p	Expr
+True	False
+False	False
+
+STEP 6 - De Morgan's law
+p	q	Expr
+True	True	False
+True	False	True
+False	True	True
+False	False	True
+Equivalent: True
+
+STEP 7 - implication
+p	q	Expr
+True	True	True
+True	False	False
+False	True	True
+False	False	True
+Equivalent: True
+
+STEP 8 - own formulas
+E1: not (r implies p)
+E2: (r and not p)
+p	r	Expr
+True	True	False
+True	False	False
+False	True	True
+False	False	False
+Verdict: True
+Witness: none
+
+STEP 9 - different variable lists
+KeyError: 'r'
+A0713BE5C3

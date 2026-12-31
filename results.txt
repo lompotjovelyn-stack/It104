@@ -1,0 +1,23 @@
+Python version: Python 3.12.0
+
+=== Step 4: Operator Truth Tables ===
+my_not(True) -> False
+my_not(False) -> True
+a=True, b=True | and=True | or=True | implies=True
+a=True, b=False | and=False | or=True | implies=False
+a=False, b=True | and=False | or=True | implies=True
+a=False, b=False | and=False | or=False | implies=True
+
+=== Step 6: Evaluator Tests ===
+('and', True, ('not', False)) -> True
+('implies', ('or', False, True), False) -> False
+('or', ('and', False, True), ('not', True)) -> False
+('implies', True, ('and', True, ('not', True))) -> False
+('not', ('implies', False, False)) -> False
+('not', ('implies', ('or', True, False), ('implies', False, False))) -> False
+
+Personal EXPR: ('not', ('implies', ('or', True, False), ('implies', False, False)))
+Hand trace: (False implies False) -> True; (True or False) -> True; (True implies True) -> True; not True -> False.
+
+=== Step 7: Intentional Failure ===
+ZeroDivisionError: division by zero

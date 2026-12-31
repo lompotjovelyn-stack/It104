@@ -1,0 +1,16 @@
+Step 7 raises ZeroDivisionError because Python evaluates 1 / 0 while constructing the tuple argument, before evaluate is called. Therefore, this exact expression does not demonstrate eager evaluation inside evaluate. The evaluator itself recursively evaluates both children of a binary operator before calling the corresponding logical function. A built-in expression such as True or (1 / 0) avoids the error because Python short-circuits the right operand.
+
+Step 9 result:
+When equivalent("p and q", "p and q and r", ['p', 'q']) was run,
+the result was:
+KeyError: 'r'
+
+This answer cannot be trusted because the second expression uses r, but r was
+not enumerated in the assignments. The comparison therefore cannot vary r and
+does not establish equivalence over the complete set of variables.
+
+Fix:
+Collect every variable name from both expressions and use their sorted union
+as the complete variable list. The truth_tables.py module provides
+equivalent_complete(expr1, expr2) for this purpose. It returns True or False
+after enumerating all assignments for every variable used by either expression.
